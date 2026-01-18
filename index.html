@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CurrencyConvertor</title>
+    <!-- styling -->
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <!-- fontfamily -->
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Averia+Gruesa+Libre&family=Baloo+2:wght@400..800&family=Baloo+Bhai+2:wght@400..800&family=Baloo+Da+2:wght@400..800&family=Baloo+Paaji+2:wght@400..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+    </style>
+  </head>
+  <body>
+    <!-- audio -->
+     <audio src="ting.mp3" id="click"></audio>
+    
+    <nav class="navbar">
+      <ul>
+        <li>Currency Convertor</li>
+      </ul>
+    </nav>
+
+    <div class="container pop01">
+      <div class="cont02">
+        <div class="enterAmt">
+          <input type="text" name="form" id="exchangeAmt" />
+        </div>
+
+        <div class="imgSelectFrom">
+          <img src="https://flagsapi.com/US/shiny/64.png" id="fronImg" />
+          <select name="from" id="from"></select>
+        </div>
+
+        <i class="fa-solid fa-arrow-right-arrow-left" id="exchangeIcon"></i>
+
+        <div class="imgSelectTo">
+          <img src="https://flagsapi.com/IN/shiny/64.png" id="toImg" />
+          <select name="to" id="to"></select>
+        </div>
+      </div>
+
+      <div class="convertText">
+        <p></p>
+      </div>
+
+      <div class="btn">
+        <button>Convert</button>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>&#169; by rkvarun</p>
+    </div>
+    <!-- scripting -->
+    <script src="index.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

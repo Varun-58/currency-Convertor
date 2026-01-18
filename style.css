@@ -1,0 +1,235 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  border: 0;
+  outline: 0;
+  font-family: "Baloo 2", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  background-color: #fbf2c4;
+}
+
+.navbar {
+  width: 100vw;
+  height: 10vmin;
+  background-color: #74a892;
+  line-height: 10vmin;
+  text-align: center;
+}
+
+.navbar ul li {
+  list-style-type: none;
+  font-size: 6vmin;
+}
+
+.container {
+  background-color: #74a892;
+  height: 76vmin;
+  width: 90vmin;
+  position: absolute;
+  top: 32vmin;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 2vmin;
+  border: 0.3vmin solid #008585;
+}
+
+.cont02 {
+  height: 36vmin;
+  width: 88vmin;
+  background-color: #e5c185;
+  border-radius: 2vmin;
+  position: absolute;
+  top: 5vmin;
+  border: 0.3vmin solid #008585;
+}
+
+.enterAmt {
+  height: 12vmin;
+  width: 82vmin;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 3vmin;
+  left: 3vmin;
+}
+
+#exchangeAmt {
+  height: 9vmin;
+  width: 76vmin;
+  border-radius: 2vmin;
+  border: 0.3vmin solid #008585;
+  font-size: 5vmin;
+  padding-left: 3vmin;
+  padding-right: 3vmin;
+  caret-color: #008585;
+}
+
+#exchangeIcon {
+  position: absolute;
+  top: 25vmin;
+  right: 41.7vmin;
+  font-size: 3.5vmin;
+}
+
+.imgSelectFrom {
+  height: 11vmin;
+  width: 35vmin;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0.3vmin solid #008585;
+  border-radius: 2vmin;
+  gap: 3vmin;
+  position: absolute;
+  top: 21vmin;
+  left: 3vmin;
+}
+
+#fronImg {
+  height: 10vmin;
+}
+
+#from {
+  height: 6vmin;
+  width: 14vmin;
+  font-size: 4vmin;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.imgSelectTo {
+  height: 11vmin;
+  width: 35vmin;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0.3vmin solid #008585;
+  border-radius: 2vmin;
+  gap: 3vmin;
+  position: absolute;
+  top: 21vmin;
+  right: 3vmin;
+}
+
+#toImg {
+  height: 10vmin;
+}
+
+#to {
+  height: 6vmin;
+  width: 14vmin;
+  font-size: 4vmin;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.convertText {
+  width: 98%;
+  height: 8vmin;
+  position: absolute;
+  top: 44vmin;
+  text-align: center;
+  line-height: 8vmin;
+  display: flex;
+  justify-content: center;
+  background-color: #fbf2c4;
+  border-radius: 2vmin;
+  border: 0.3vmin solid #008585;
+}
+
+.convertText p {
+  font-size: 4.5vmin;
+  word-spacing: 1vmin;
+  letter-spacing: 0.1vmin;
+}
+
+.btn {
+  height: 14vmin;
+  width: 100%;
+  position: absolute;
+  top: 54vmin;
+  text-align: center;
+  line-height: 14vmin;
+}
+
+.btn button {
+  width: 98%;
+  height: 8vmin;
+  font-size: 5.4vmin;
+  line-height: 8vmin;
+  border-radius: 2vmin;
+  border: 0.3vmin solid #008585;
+  background-color: #fbf2c4;
+  box-shadow: 0.3vmin 0.4vmin 1vmin black;
+  cursor: pointer;
+}
+
+.footer {
+  height: 20vmin;
+  width: 100%;
+  position: absolute;
+  top: 132vmin;
+  display: flex;
+  justify-content: center;
+}
+
+.footer p {
+  position: absolute;
+  top: 3vmin;
+  font-size: 4.5vmin;
+}
+
+.pop01 {
+  animation: popConvertor 0.6s ease-out 0s 1 forwards;
+}
+@keyframes popConvertor {
+  0% {
+    transform: scale(0.2);
+  }
+  70% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.pop02 {
+  animation: popText 0.5s ease-out 0s 1 forwards;
+}
+@keyframes popText {
+  0% {
+    transform: scale(0.2);
+  }
+  70% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.bounce {
+  animation: bounseBtn 0.3s ease 0s 1 normal;
+}
+@keyframes bounseBtn {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.75);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
