@@ -135,7 +135,7 @@ body {
 
 .convertText {
   width: 98%;
-  height: 8vmin;
+  height: 10vmin;
   position: absolute;
   top: 44vmin;
   text-align: center;
@@ -151,13 +151,19 @@ body {
   font-size: 4.5vmin;
   word-spacing: 1vmin;
   letter-spacing: 0.1vmin;
+  height: 9vmin;
+  width: 83vmin;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  scrollbar-width: thin;
 }
 
 .btn {
   height: 14vmin;
   width: 100%;
   position: absolute;
-  top: 54vmin;
+  top: 58vmin;
   text-align: center;
   line-height: 14vmin;
 }
